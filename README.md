@@ -35,7 +35,7 @@
 
 | Inicio de Sesión y Roles | Panel del Prestador | Catálogo del Cliente | Mapa y Ruta GPS |
 | :---: | :---: | :---: | :---: |
-| ![Login](docs/login.png) | ![Prestador](docs/prestador.png) | ![Cliente](docs/cliente.png) | ![Mapa](docs/mapa.png) |
+| ![Login](docs/login.png) | ![Prestador](docs/prestador.png) | ![Cliente](docs/cliente.png) | ![Mapa](docs/mapa1.png) |
 
 ---
 
